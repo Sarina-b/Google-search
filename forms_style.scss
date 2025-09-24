@@ -1,0 +1,50 @@
+%form_container_style{
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+}
+
+%input_container_style{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+}
+%search_form_style{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+.main_form_container{
+    @extend %form_container_style;
+    justify-content: center;
+    align-items: center;
+}
+.advanced_form_container{
+    @extend %form_container_style;
+    justify-content: flex-start;
+    margin-top: 2%;
+    align-items: flex-start;
+}
+.main_input_container{
+    @extend  %input_container_style;
+    position: relative;
+    align-items: center;
+}
+.advanced_input_container{
+    @extend  %input_container_style;
+    align-items: flex-start;
+    gap: 30px;
+    margin-left: 2%;
+}
+.main_search_form{
+    @extend %search_form_style;
+    align-items: center;
+}
+.advanced_search_form{
+    @extend %search_form_style;
+    align-items: flex-start;
+}

@@ -1,0 +1,104 @@
+body{
+    background-color: white;
+}
+.google_as_title{
+    font-family:Arial, sans-serif ;
+    font-size: 30px;
+    top: 0%;
+}
+.advanced_search_as_title{
+    font-family:Arial, sans-serif ;
+    color: rgb(228, 65, 65);
+    font-size: 25px;
+    margin-left: 2%;
+}
+.google_search{
+    display: flex;
+    justify-content: center;
+}
+.advanced_input_fields{
+    justify-content: center;
+    align-items:center;
+    width: 25%;
+    height: 25px;
+    text-align: left;
+    font-size: small;
+}
+.head_container{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 34%;
+    font-size: larger;
+    font-family:Arial, sans-serif ;
+}
+
+.each_field_container{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap:30px;
+}
+.extra_information{
+    display: flex;
+    font-family:Arial, sans-serif ;
+    font-size: smaller;
+    justify-content: center;
+    align-items: center;
+
+}
+.labels{
+    width: 15%;
+    font-family:Arial, sans-serif ;
+}
+hr{
+    width:90% ;
+    margin-left: 0;
+}
+.second_line{
+    width: 70%;
+}
+@media (max-width:640px) {
+    .extra_information{
+        display: none;
+    }
+    .second_head_label{
+        display: none;
+    }
+    .advanced_input_fields{
+        width: 85%;
+    }
+    .submit_btn_advance{
+        width: 30%;
+        margin-left: 58%;
+    }
+    .each_field_container{
+        flex-direction: column;
+        gap: 8px;
+    }
+    .labels{
+        width: 70%;
+    }   
+}
+@media (min-width:641px) and (max-width:1024px) {
+    .extra_information{
+        display: none;
+    }
+     .second_head_label{
+        display: none;
+    }
+    .advanced_input_fields{
+        width: 60%;
+    }
+    .labels{
+        width: 30%;
+    }
+    .submit_btn_advance{
+        width: 20%;
+        margin-left: 76.5%;
+    }
+    
+}
+
+
+

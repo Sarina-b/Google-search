@@ -1,0 +1,33 @@
+%submit_btn_style{
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    width: 12%;
+    font-family: Arial, sans-serif;
+}
+%hover_btn_style{
+    transform: scale(1.05);
+}
+.submit_btn_main{
+    @extend %submit_btn_style;
+    height: 40px;
+    background-color: white;
+}
+
+.submit_btn_advance{
+    @extend %submit_btn_style;
+    height: 35px;
+    background-color: rgb(52, 141, 243);
+    border-color: white;
+    color: white;
+    margin-left: 32%;
+}
+.submit_btn_main:hover{
+    @extend %hover_btn_style;
+    background-color:rgb(228, 222, 222);
+}
+.submit_btn_advance:hover{
+    @extend %hover_btn_style;
+    background-color:rgb(52, 141, 243);
+}
+

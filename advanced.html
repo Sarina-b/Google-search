@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Advanced Search</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <link href="main.css" rel="stylesheet">
+    <body>
+        <div class="links">
+            <a class="each_link" href="index.html" >Google search</a>
+            <a class="each_link" href="images.html">Images</a>
+        </div>
+        <p class="google_as_title">Google</p>
+        <p class="advanced_search_as_title">Advanced Search</p>
+        <hr/>
+        <div class="advanced_form_container">
+            <form class="advanced_search_form" action="https://www.google.com/search">
+                <div class="advanced_input_container">
+                <div class="head_container">
+                   <label class="first_head_label">Find pages with... </label>
+                   <label class="second_head_label">To do this in the search box.</label>
+                </div>
+                <div class="each_field_container">
+                   <label class="labels">all these words: </label>
+                   <input class="advanced_input_fields" type="text" name="as_q">
+                   <label class="extra_information">Type the important words: tri-colour rat terrier</label>
+                </div>
+                <div class="each_field_container">
+                    <label class="labels">this exact word or phrase:</label>
+                    <input class="advanced_input_fields" type="text" name="as_epq">
+                    <label class="extra_information">Put exact words in quotes: "rat terrier"</label>
+                </div>
+                <div class="each_field_container">
+                    <label  class="labels">any of these words:</label>
+                    <input class="advanced_input_fields" type="text" name="as_oq">
+                    <label class="extra_information">Type OR between all the words you want: miniature OR standard</label>
+                </div>
+                <div class="each_field_container">
+                    <label class="labels">none of these words:</label>
+                    <input class="advanced_input_fields" type="text" name="as_eq">
+                    <label class="extra_information">Put a minus sign just before words that you don't want: -rodent, -"Jack Russell"</label>
+                </div>
+                <hr class="second_line"/>
+                <div class="head_container">
+                   <label class="head_label">narrow your results by...</label>
+                </div>
+                <div class="each_field_container">
+                   <label class="labels">language: </label>
+                   <select class="advanced_input_fields" list="any language" name="lr" title="language">
+                    <!-- some languages as example -->
+                     <option value="">any language</option><option value="lang_af">Afrikaans</option>
+                     <option value="lang_ar">Arabic</option><option value="lang_hy">Armenian</option>
+                     <option value="lang_en">English</option><option value="lang_tl">Filipino</option>
+                     <option value="lang_fr">French</option><option value="lang_de">German</option>
+                     <option value="lang_el">Greek</option><option value="lang_it">Italian</option>
+                     <option value="lang_ja">Japanese</option><option value="lang_ko">Korean</option>
+                     <option value="lang_lv">Latvian</option><option value="lang_no">Norwegian</option>
+                     <option value="lang_fa">Persian</option><option value="lang_tr">Turkish</option>
+                    </select>
+                   <label class="extra_information">Find pages in the language that you select.</label>
+                </div>
+                <div class="each_field_container">
+                   <label class="labels">region:</label>
+                   <select class="advanced_input_fields" name="cr" title="region">
+                   <!-- some countries as example -->
+                   <option value="">any region</option>
+                   <option value="countryAF">Afghanistan</option><option value="countryAL">Albania</option>
+                   <option value="countryDZ">Algeria</option><option value="countryAS">American Samoa</option>
+                   <option value="countryAD">Andorra</option><option value="countryAO">Angola</option>
+                   <option value="countryAI">Anguilla</option><option value="countryAQ">Antarctica</option>
+                   <option value="countryFI">Finland</option><option value="countryFR">France</option>
+                   <option value="countryIN">India</option><option value="countryID">Indonesia</option>
+                   <option value="countryIR">Iran</option><option value="countryIQ">Iraq</option>
+                   <option value="countryIE">Ireland</option><option value="countryIL">Israel</option>
+                   <option value="countryIT">Italy</option><option value="countryGB">United Kingdom</option>
+                   <option value="countryUS">United States</option><option value="countryUY">Uruguay</option>
+                   <option value="countryUZ">Uzbekistan</option><option value="countryZM">Zambia</option>
+                   </select>
+                   <label class="extra_information">Find pages published in a particular region.</label>
+                </div>
+                <div class="each_field_container">
+                   <label class="labels">last update:</label>
+                   <select class="advanced_input_fields" name="as_qdr" title="time range">
+                     <option value="">anytime</option>
+                     <option value="d">past 24 hours</option>
+                     <option value="w">past week</option>
+                     <option value="m">past month</option>
+                     <option value="y">past year</option>
+                   </select>
+                   <label class="extra_information">Find pages updated within the time that you specify.</label>
+                </div>
+                </div>
+            <input class="submit_btn_advance" type="submit" value="Advanced Search">
+        </form>
+        </div>  
+    </body>
+</html>
